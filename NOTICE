@@ -1,0 +1,12 @@
+MirrorHem
+Educational CLI that predicts where a garment's hem or cuff falls on a
+synthetic body and on a described photo frame. The hem-placement layer only:
+no camera, no image reading, no model, no garment width.
+Created by Dina Torabi (GitHub: @Dinameat) in 2026.
+If you use, copy, or adapt this project or its code, please keep the credit to
+Dina Torabi (@Dinameat) and link to https://github.com/Dinameat/mirror-hem.
+License: GNU General Public License v3.0 or later (see LICENSE).
+Copies and modified versions must stay under the GPL, keep this credit, and
+make their source code available. You may not claim you wrote this project.
+The synthetic body profiles and photo frames follow the same format as the
+earlier MirrorMap and MirrorOverlay projects by Dina Torabi.

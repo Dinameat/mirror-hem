@@ -1,0 +1,68 @@
+{
+  "profile": {
+    "profile_id": "BP_01",
+    "profile_name": "Ava",
+    "height_cm": 168.0,
+    "shoulder_cm": 39.0,
+    "arm_cm": 58.0,
+    "inseam_cm": 78.0
+  },
+  "frame": {
+    "frame_id": "FR_01",
+    "frame_name": "portrait 1080x1920",
+    "width_px": 1080,
+    "height_px": 1920,
+    "head_top_y_px": 180,
+    "floor_y_px": 1720,
+    "center_x_px": 540,
+    "body_span_px": 1540
+  },
+  "garment": {
+    "garment_id": "G01",
+    "garment_name": "linen shirt",
+    "garment_type": "shirt",
+    "size": "M",
+    "length_cm": 72.0,
+    "sleeve_cm": 61.0,
+    "inseam_cm": null
+  },
+  "px_per_cm": 9.17,
+  "line_x_px": {
+    "left": 361.3,
+    "right": 718.8
+  },
+  "edges": [
+    {
+      "edge": "hem",
+      "label": "hem",
+      "measurement_cm": 72.0,
+      "reference": "shoulder line",
+      "height_from_floor_cm": 65.4,
+      "where": "17.5 cm above knee level",
+      "between": [
+        "knee",
+        "hip"
+      ],
+      "on_body": true,
+      "screen_y": 0.6106,
+      "y_px": 1120.3,
+      "inside": true,
+      "clipped": []
+    },
+    {
+      "edge": "cuff",
+      "label": "sleeve cuff",
+      "measurement_cm": 61.0,
+      "reference": "shoulder line",
+      "height_from_floor_cm": 76.4,
+      "where": "3 cm below wrist level",
+      "between": null,
+      "on_body": true,
+      "screen_y": 0.5451,
+      "y_px": 1019.4,
+      "inside": true,
+      "clipped": [],
+      "vs_wrist_cm": -3.0
+    }
+  ]
+}

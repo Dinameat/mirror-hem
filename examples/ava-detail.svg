@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="title description">
+  <title id="title">MirrorHem · Ava wearing G01 in size M</title>
+  <desc id="description">Enlarged vertical detail of FR_01 from rows 970 to 1138. The sleeve cuff is at 1019.4 pixels and the hem is at 1120.3 pixels. Lines span x 361.3 to 718.8 in the source frame.</desc>
+  <rect width="1000" height="280" rx="14" fill="#fbf8f6"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#252334">
+    <text x="34" y="41" font-weight="bold" font-size="17">Ava · Linen shirt · M</text>
+    <text x="966" y="41" font-size="15" text-anchor="end" fill="#555365">FR_01  /  1080 × 1920 px  /  Detail</text>
+    <path d="M34 61H966" stroke="#ded8d9"/>
+    <g transform="translate(-170 -875)" stroke-linecap="round">
+      <path d="M295 970V1138 M295 1000H888 M295 1050H888 M295 1100H888" stroke="#e4dcdd" fill="none"/>
+      <path d="M540 970V1138" stroke="#cdc4ca" stroke-dasharray="3 5"/>
+      <g text-anchor="end" fill="#696272" font-size="14">
+        <text x="279" y="1005">1000</text>
+        <text x="279" y="1055">1050</text>
+        <text x="279" y="1105">1100</text>
+      </g>
+      <g stroke="#b31d56" stroke-width="3" stroke-dasharray="10 8">
+        <line x1="361.3" x2="718.8" y1="1019.4" y2="1019.4"/>
+        <line x1="361.3" x2="718.8" y1="1120.3" y2="1120.3"/>
+      </g>
+      <g fill="#b31d56">
+        <circle cx="540" cy="1019.4" r="7"/>
+        <circle cx="540" cy="1120.3" r="7"/>
+      </g>
+      <g font-size="18" font-weight="bold">
+        <text x="747" y="1025.4">Cuff</text>
+        <text x="747" y="1126.3">Hem</text>
+      </g>
+      <g font-size="17" text-anchor="end" fill="#97244d">
+        <text x="976" y="1025.4">76.4 cm</text>
+        <text x="976" y="1126.3">65.4 cm</text>
+        <text x="1136" y="1025.4">1019.4 px</text>
+        <text x="1136" y="1126.3">1120.3 px</text>
+      </g>
+    </g>
+    <g font-size="13" fill="#696272" text-anchor="end">
+      <text x="109" y="88">Row</text>
+      <text x="806" y="88">Above floor</text>
+      <text x="966" y="88">Image row</text>
+    </g>
+  </g>
+</svg>

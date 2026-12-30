@@ -1,0 +1,6 @@
+include CHANGELOG.md
+include tests/test_mirror_hem.py
+include tests/test_regressions.py
+
+include examples/ava-shirt.json examples/ava-shirt.svg
+include examples/ava-detail.svg

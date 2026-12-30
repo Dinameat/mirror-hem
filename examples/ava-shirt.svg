@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <title>MirrorHem — Ava (BP_01) wearing linen shirt size M on portrait 1080x1920 (FR_01) — estimated placement</title>
+  <g id="edges" stroke="#c2185b" stroke-width="3" stroke-dasharray="10 8">
+    <line id="edge-hem" x1="361.3" y1="1120.3" x2="718.8" y2="1120.3"/>
+    <line id="edge-cuff" x1="361.3" y1="1019.4" x2="718.8" y2="1019.4"/>
+  </g>
+  <g id="points" fill="#c2185b">
+    <circle id="dot-hem" cx="540.0" cy="1120.3" r="7"/>
+    <circle id="dot-cuff" cx="540.0" cy="1019.4" r="7"/>
+  </g>
+  <g id="labels" font-family="sans-serif" font-size="22" fill="#c2185b">
+    <text id="label-hem" x="728.8" y="1120.3" text-anchor="start" font-size="13.000">hem 65.4 cm — 17.5 cm above knee level</text>
+    <text id="label-cuff" x="728.8" y="1019.4" text-anchor="start" font-size="13.000">sleeve cuff 76.4 cm — 3 cm below wrist level</text>
+  </g>
+</svg>

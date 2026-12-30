@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "mirror-hem"
+version = "0.1.1"
+description = "Educational CLI that places garment hems and cuffs on a synthetic body and photo frame."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+authors = [
+    { name = "Dina Torabi" },
+]
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE", "NOTICE"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+]
+[project.urls]
+Homepage = "https://github.com/Dinameat/mirror-hem"
+[project.scripts]
+mirror-hem = "mirror_hem:main"
+[tool.setuptools]
+py-modules = ["mirror_hem"]
+packages = ["mirror_hem_data"]
+package-dir = {mirror_hem_data = "data"}
+include-package-data = false
+
+[tool.setuptools.package-data]
+mirror_hem_data = ["body_profiles.csv", "frames.csv", "garments.csv", "data_dictionary.md"]

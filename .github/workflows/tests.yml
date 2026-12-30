@@ -1,0 +1,41 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  unittest:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.9", "3.10", "3.11", "3.12", "3.13", "3.14", "3.15"]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Check installed console command outside the repository
+        run: |
+          python -m pip install --no-deps .
+          cd "$(mktemp -d)"
+          mirror-hem summary --json > summary.json
+          mirror-hem svg Ava G01 FR_01 --size M --out example.svg
+          python - <<'PY'
+          import json
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          report = json.loads(Path("summary.json").read_text(encoding="utf-8"))
+          assert (report["placements"], report["edges"], report["inside"]) == (480, 720, 579)
+          assert len(ET.parse("example.svg").findall(".//{*}line")) == 2
+          PY
